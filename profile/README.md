@@ -21,10 +21,8 @@ Neu Box 为 GPU、NPU 等异构计算节点提供统一的资源入口，将设�
 
 | 仓库 | 职责 | 入口 |
 |---|---|---|
-| [**neu_box**](https://github.com/neusbox/neu_box) | 核心 Worker、设备沙盒、任务队列、安装与升级 | [部署文档](https://github.com/neusbox/neu_box/blob/main/docs/deployment.md) · [Releases](https://github.com/neusbox/neu_box/releases) |
-| [**neu_box_webui**](https://github.com/neusbox/neu_box_webui) | 多节点管理、任务转发、实验记录和 Web 界面 | [使用说明](https://github.com/neusbox/neu_box_webui#readme) |
-| [**neu_box_goClient**](https://github.com/neusbox/neu_box_goClient) | `neu-sbox` CLI、终端沙盒、任务跟踪和 Agent skill | [使用说明](https://github.com/neusbox/neu_box_goClient#readme) |
-
+| [**NeuBox**](https://github.com/neu-box/NeuBox) | 核心 Worker、设备沙盒、任务队列、安装与升级 | [部署文档]([https://github.com/neu-box/NeuBox](https://github.com/neu-box/NeuBox)/blob/main/docs/deployment.md) · [Releases](https://github.com/neu-box/NeuBox/releases) |
+| [**NeuOps**](https://github.com/neu-box/NeuOps) | 多节点管理、任务转发、实验记录和 Web 界面 | [使用说明](https://github.com/neu-box/NeuOps#readme) |
 三个仓库独立维护、独立发版，不共享运行时代码，仅通过版本化 HTTP 契约协作。
 核心仓库使用 submodule 固定经过验证的 WebUI 与 CLI 配套提交。
 
@@ -39,11 +37,11 @@ Neu Box 为 GPU、NPU 等异构计算节点提供统一的资源入口，将设�
 
 ## 快速入口
 
-- [开始部署 Worker](https://github.com/neusbox/neu_box#快速开始)
-- [Worker HTTP API v2](https://github.com/neusbox/neu_box/blob/main/docs/worker-api.md)
-- [安装 `neu-sbox`](https://github.com/neusbox/neu_box_goClient#安装)
-- [运行 WebUI](https://github.com/neusbox/neu_box_webui#直接运行)
-- [提交问题与建议](https://github.com/neusbox/neu_box/issues)
+- [开始部署 Worker](https://github.com/neu-box/NeuBox#快速开始)
+- [Worker HTTP API v2](https://github.com/neu-box/NeuBox/blob/main/docs/worker-api.md)
+- [安装 `neu-sbox`](https://github.com/neu-box/NeuOps#安装)
+- [运行 WebUI](https://github.com/neu-box/NeuOps#直接运行)
+- [提交问题与建议](https://github.com/neu-box/NeuBox/issues)
 
 <p align="center">
   <sub>Built for practical accelerator sharing on Linux.</sub>
